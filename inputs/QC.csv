@@ -1,0 +1,12 @@
+Study,umi_lowlim,umi_uplim,gene_dip,gene_upp,mt_perc,umiFile
+Hay18,1200,5000,500,2000,15,inputs/scRNA/Hay18/Hay18.h5
+Oetjen18,1400,15000,500,2500,10,inputs/scRNA/Oetjen18/Oetjen18.h5
+Luecken21a,1750,12500,500,4000,15,inputs/scRNA/Luecken21/Luecken21a.h5
+Luecken21b,1200,5000,300,3000,10,inputs/scRNA/Luecken21/Luecken21b.h5
+Ainciburu23,2500,25000,800,5000,10,inputs/scRNA/Ainciburu23/Ainciburu23.h5
+Krishnan23,1200,40000,500,6000,15,inputs/scRNA/Krishnan23/Krishnan23.h5
+Lasry23,800,15000,500,4000,15,inputs/scRNA/Lasry23/Lasry23.h5
+Jung22,1500,15000,500,5000,15,inputs/scRNA/Jung22/Jung22.h5
+Ferrall22,800,20000,300,4000,15,inputs/scRNA/Ferrall22/Ferrall22.h5
+Penter23,1200,15000,500,4000,15,inputs/scRNA/Penter23/Penter23.h5
+Witkowski20,1500,15000,500,4000,15,inputs/scRNA/Witkowski20/Witkowski20.h5

@@ -1,0 +1,20 @@
+metric	label	type	pos
+Overall Score	Overall Score	overall	0.5
+Total Batch-corr.	Total Batch-corr.	Total Batch-corr.	2.5
+PCR_batch	PCR batch	Total Batch-corr.	4.5
+ASW_label/batch	Batch ASW	Total Batch-corr.	5.5
+iLISI	Graph iLISI	Total Batch-corr.	6.5
+graph_conn	Graph conn.	Total Batch-corr.	7.5
+kBET	kBET	Total Batch-corr.	8.5
+Total Bio-cons.	Total Bio-cons.	Total Bio-cons.	10
+NMI_cluster/label	NMI celltype	Total Bio-cons.	12
+ARI_cluster/label	ARI celltype	Total Bio-cons.	13
+ASW_label	Celltype ASW	Total Bio-cons.	14
+isolated_label_F1	Isolated label F1	Total Bio-cons.	15
+isolated_label_silhouette	Isolated label Sil.	Total Bio-cons.	16
+cLISI	Graph cLISI	Total Bio-cons.	17
+cell_cycle_conservation	Cell cycle	Total Bio-cons.	18
+Total Dev-cons.	Total Dev-cons.	Total Dev-cons.	19.5
+pB_EPI_PE_TE	Lineage branching	Total Dev-cons.	21.5
+pBsep	preBlast separation	Total Dev-cons.	22.5
+tempOrder	Temporal ordering	Total Dev-cons.	23.5

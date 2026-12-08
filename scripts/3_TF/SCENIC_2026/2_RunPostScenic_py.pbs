@@ -1,0 +1,23 @@
+#PBS -S /bin/bash
+#PBS -q super
+#PBS -l ncpus=10
+#PBS -l mem=200gb
+#PBS -l walltime=2:00:00
+#PBS -N runSCENIC
+#PBS -o log/2_runSCENICpost_HSPCreps.out
+#PBS -j oe
+
+echo "Job started at $(date)"
+
+cd "$PBS_O_WORKDIR"   # submit with qsub from the scBMatlas root
+module load singularity
+
+
+### Post SCENIC cleanup
+singularity exec inputs/pyscenic/aertslab-pyscenic-0.12.1.sif \
+    python3 scripts/3_TF/SCENIC_2026/2_runSCENICpost_HSPCreps.py
+
+echo "postScenic done"
+
+echo "Job done at $(date)"
+date

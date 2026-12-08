@@ -1,0 +1,23 @@
+# Generated results (large; recreated by the scripts)
+outputs/
+
+# Local-only notes
+SCRIPT_MAP.md
+to-be-confirmed.md
+
+# Large/raw inputs not shipped (see to-be-confirmed.md, section 3)
+inputs/scRNA/
+inputs/Bulk_RNAseq/
+inputs/CHIP-seq/
+inputs/CellLine/
+inputs/pyscenic/
+inputs/ensembl108hg_geneInfo.txt
+
+# PBS logs, R/Python clutter
+log/
+.Rhistory
+.RData
+.Rproj.user/
+__pycache__/
+*.pyc
+.DS_Store

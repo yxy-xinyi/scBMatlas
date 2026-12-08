@@ -1,0 +1,46 @@
+#PBS -S /bin/bash
+#PBS -q super
+#PBS -l ncpus=50
+#PBS -l mem=200gb
+#PBS -l walltime=60:00:00
+#PBS -N runSCENIC29
+#PBS -o log/runSCENIC_seed29.out
+#PBS -j oe
+
+THIS_SEED=29
+NUM_WORKERS=50
+echo "Job started at $(date)"
+
+### Start of script
+cd "$PBS_O_WORKDIR"   # submit with qsub from the scBMatlas root
+module load singularity
+echo "Start SCENIC"
+
+## Run SCENIC for HSPC panmye
+singularity exec inputs/pyscenic/aertslab-pyscenic-0.12.1.sif \
+    pyscenic grn --num_workers $NUM_WORKERS --seed 42 \
+    -o outputs/3_TF/SCENIC_outputs/5runs/oupHSPC_downsamp_seed${THIS_SEED}.scenic.adjacencies.tsv \
+    outputs/3_TF/SCENIC_outputs/5runs/oupHSPC_downsamp_seed${THIS_SEED}.csv \
+    inputs/pyscenic/hs_hgnc_tfs.txt
+
+
+singularity exec inputs/pyscenic/aertslab-pyscenic-0.12.1.sif \
+    pyscenic ctx --num_workers $NUM_WORKERS \
+    outputs/3_TF/SCENIC_outputs/5runs/oupHSPC_downsamp_seed${THIS_SEED}.scenic.adjacencies.tsv \
+    inputs/pyscenic/hg38_10kbp_up_10kbp_down_full_tx_v10_clust.genes_vs_motifs.rankings.feather \
+    inputs/pyscenic/hg38_500bp_up_100bp_down_full_tx_v10_clust.genes_vs_motifs.rankings.feather \
+    --annotations_fname inputs/pyscenic/motifs-v10nr_clust-nr.hgnc-m0.001-o0.0.tbl \
+    --expression_mtx_fname outputs/3_TF/SCENIC_outputs/5runs/oupHSPC_downsamp_seed${THIS_SEED}.csv \
+    --mode "custom_multiprocessing" \
+    --output outputs/3_TF/SCENIC_outputs/5runs/oupHSPC_downsamp_seed${THIS_SEED}.scenic.regulons.csv
+
+singularity exec inputs/pyscenic/aertslab-pyscenic-0.12.1.sif \
+    pyscenic aucell --num_workers $NUM_WORKERS --seed 42 \
+    -o outputs/3_TF/SCENIC_outputs/5runs/oupHSPC_downsamp_seed${THIS_SEED}.scenic.regulonsAUC.csv \
+    outputs/3_TF/SCENIC_outputs/5runs/oupHSPC_downsamp_seed${THIS_SEED}.csv \
+    outputs/3_TF/SCENIC_outputs/5runs/oupHSPC_downsamp_seed${THIS_SEED}.scenic.regulons.csv
+
+echo "HSPC done"
+date
+
+echo "Job done at $(date)"

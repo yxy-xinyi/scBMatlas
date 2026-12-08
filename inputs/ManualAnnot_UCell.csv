@@ -1,0 +1,228 @@
+Study,AnnotLevel,Compart,Clust,NewID,Reasoning 
+Hay18,L1,ALL,LyT-NK11,LyB-Other,
+Hay18,L1,ALL,LyT-NK18,MegaEry,
+Oetjen18,L1,ALL,Mye5,HSPC,
+Oetjen18,L1,ALL,LyB-Other5,HSPC,
+Oetjen18,L1,ALL,LyB-Other7,MegaEry,
+Oetjen18,L1,ALL,LyT-NK13,MegaEry,
+Oetjen18,L1,ALL,LyT-NK15,LyB-Other,
+Oetjen18,L1,ALL,LyT-NK16,MegaEry,
+Oetjen18,L1,ALL,MegaEry7,HSPC,
+Luecken21a,L1,ALL,MegaEry2,HSPC,
+Luecken21b,L1,ALL,LyT-NK12,HSPC,
+Luecken21b,L1,ALL,LyT-NK23,LyB-Other,
+Hay18,L2,HSPC,CLP1,LMPP,"Express HSC genes CRHBP and AVP, and Express LMPP genes SPINK2 and C1QTNF4 , weak PRSS2 and no ACY3"
+Hay18,L2,HSPC,GMP3,LMPP,"Express LMPP genes NPW and C1QTNF4 , no ACY3, PRSS2"
+Hay18,L2,HSPC,GMP9,LMPP,"Express LMPP genes NPW and C1QTNF4 , no ACY3, PRSS2"
+Hay18,L2,HSPC,GMP13,LMPP,"Express LMPP genes NPW and C1QTNF4 , no ACY3, PRSS2"
+Hay18,L2,HSPC,GMP15,LMPP,"Express LMPP genes NPW and C1QTNF4 , no ACY3, PRSS2"
+Hay18,L2,HSPC,MKP1,Platelet,Express PPBP but not CD34
+Hay18,L2,LyT-NK,MAIT11,CD8Eff1,Express GZMK and IFNG
+Hay18,L2,LyT-NK,CD8Eff35,CD8Eff1,Express GZMK and IFNG
+Hay18,L2,LyT-NK,MAIT6,CD8Eff1,Express GZMK and IFNG
+Hay18,L2,LyT-NK,CD8Eff32,CD8Eff1,Express GZMK and IFNG
+Hay18,L2,LyT-NK,CD8Eff31,CD8Eff1,Express GZMK and IFNG
+Hay18,L2,LyT-NK,CD8Eff11,CD8Eff1,Express GZMK and IFNG
+Hay18,L2,LyT-NK,CD8Eff12,CD8Eff1,Express GZMK and IFNG
+Hay18,L2,LyT-NK,CD4Mem1,CD8Eff3,Express GZMK
+Hay18,L2,LyT-NK,MAIT9,CD8Eff3,Express GZMK
+Hay18,L2,LyT-NK,CD4Mem2,CD8Eff3,Express GZMK
+Hay18,L2,LyT-NK,ProlifNK6,CD8Eff2,"Express GZMB, GZMH "
+Hay18,L2,LyT-NK,ProlifNK14,CD8Eff2,"Express GZMB, GZMH "
+Hay18,L2,LyT-NK,ProlifNK18,CD8Eff2,"Express GZMB, GZMH "
+Hay18,L2,LyT-NK,ProlifNK22,CD8Eff2,"Express GZMB, GZMH "
+Hay18,L2,LyT-NK,ProlifNK17,CD8Eff2,"Express GZMB, GZMH "
+Hay18,L2,LyT-NK,ProlifNK13,CD8Eff2,"Express GZMB, GZMH "
+Hay18,L2,LyT-NK,ProlifNK19,CD8Eff2,"Express GZMB, GZMH "
+Hay18,L2,LyT-NK,ProlifNK9,CD8Eff2,"Express GZMB, GZMH "
+Hay18,L2,LyT-NK,ProlifNK1,CD8Eff2,"Express GZMB, GZMH "
+Hay18,L2,LyT-NK,ProlifNK16,CD8Eff2,"Express GZMB, GZMH "
+Hay18,L2,LyT-NK,ProlifNK10,CD8Eff2,"Express GZMB, GZMH "
+Hay18,L2,LyT-NK,ProlifNK15,CD8Eff2,"Express GZMB, GZMH "
+Hay18,L2,LyT-NK,ProlifNK5,CD8Eff2,"Express GZMB, GZMH "
+Hay18,L2,LyT-NK,ProlifNK20,CD8Eff2,"Express GZMB, GZMH "
+Hay18,L2,LyT-NK,ProlifNK3,NKCD56,NCAM1+ and KLRC1+
+Hay18,L2,LyT-NK,ProlifNK8,NKCD56,NCAM1+ and KLRC1+
+Hay18,L2,LyT-NK,ProlifNK11,NKCD56,NCAM1+ and KLRC1+
+Hay18,L2,LyT-NK,ProlifNK4,NKCD56,NCAM1+ and KLRC1+
+Hay18,L2,LyT-NK,ProlifNK7,NK,"KLRC2+, NCAM1 expressed but not high"
+Hay18,L2,LyT-NK,ProlifNK2,NK,"KLRC2+, NCAM1 expressed but not high"
+Hay18,L2,LyT-NK,ProlifNK21,NK,"KLRC2+, NCAM1 expressed but not high"
+Hay18,L2,LyT-NK,CD4Naive6,CD4Mem,express FOXP3
+Hay18,L2,LyT-NK,MAIT2,CD4Naive,"Express CD4 and CCR7,LEF1"
+Hay18,L2,LyT-NK,CD4Mem4,CD4Naive,"Express CD4 and CCR7,LEF1"
+Hay18,L2,LyT-NK,MAIT7,CD4Mem,"Express CD4 and IL7R, no Eff marker"
+Hay18,L2,LyT-NK,MAIT8,CD4Mem,"Express CD4 and IL7R, no Eff marker"
+Hay18,L2,LyT-NK,CD8Mem1,CD4Mem,"Express CD4 and IL7R, no Eff marker"
+Hay18,L2,LyT-NK,MAIT10,CD4Mem,"Express CD4 and IL7R, no Eff marker"
+Hay18,L2,LyT-NK,MAIT3,CD4Mem,"Express CD4 and IL7R, no Eff marker"
+Hay18,L2,LyB-Other,NaiveB9,TransB,Express BMP3 but not FCER2
+Hay18,L2,LyB-Other,TransB3,ProB,"Not Expressing anything B, CD34+ DNTT+"
+Hay18,L2,LyB-Other,TransB10,NaiveB,express TCL1A and FCER2
+Hay18,L2,LyB-Other,MemB5,NaiveB,express TCL1A and FCER3
+Hay18,L2,MegaEry,EarlyEry21,LateEry,Stronger CTSE than CNRIP1 and GATA1
+Hay18,L2,MegaEry,EarlyEry20,LateEry,Stronger CTSE than CNRIP1 and GATA1
+Hay18,L2,MegaEry,EarlyEry15,LateEry,Stronger CTSE than CNRIP1 and GATA1
+Hay18,L2,MegaEry,EarlyEry14,LateEry,Stronger CTSE than CNRIP1 and GATA1
+Hay18,L2,MegaEry,EarlyEry11,LateEry,Stronger CTSE than CNRIP1 and GATA1
+Hay18,L2,MegaEry,EarlyEry16,LateEry,Stronger CTSE than CNRIP1 and GATA1
+Hay18,L2,MegaEry,EarlyEry1,CD8Naive,"Express CD8A, CCR7,LEF1,SELL"
+Hay18,L2,MegaEry,EarlyEry18,CD8Eff1,"Express GZMK, GZMB, GZMH and KLRB1 (a bit of IFNG)"
+Hay18,L2,MegaEry,LateEry4,CD14Mono,"Express ITGAM,CD14"
+Hay18,L2,MegaEry,LateEry5,NaiveB,"Express CD19, FCER2, TCL1A"
+Hay18,L2,Mye,pre-pDC1,pDC,"Express many pDC genes e.g. SCAMP5,PTCRA"
+Hay18,L2,Mye,pre-pDC3,pDC,"Express many pDC genes e.g. SCAMP5,PTCRA"
+Hay18,L2,Mye,pre-pDC5,pDC,"Express many pDC genes e.g. SCAMP5,PTCRA"
+Hay18,L2,Mye,CD14Mono34,CD16Mono,More likely to be CD14+CD16+ intermediate monocyte but we don’t have this in l2
+Hay18,L2,Mye,CD14Mono16,pre-mDC,Express RNASE2 more
+Hay18,L2,Mye,CD14Mono7,pre-mDC,Express RNASE2 more
+Hay18,L2,Mye,CD14Mono3,pre-mDC,Express RNASE2 more
+Hay18,L2,Mye,CD14Mono5,pre-mDC,Express RNASE2 more
+Hay18,L2,Mye,CD14Mono1,pre-mDC,Express RNASE2 more
+Hay18,L2,Mye,CD14Mono10,pre-mDC,Express RNASE2 more
+Oetjen18,L2,HSPC,CLP1,LMPP,"Does not express ACY3, PRSS2. Instead express C1QTNF4"
+Oetjen18,L2,HSPC,CLP2,LMPP,"Does not express ACY3, PRSS2. Instead express C1QTNF4"
+Oetjen18,L2,HSPC,GMP11,pre-mDC,Doesn’t express any HSPC markers. Instead express CLEC10A
+Oetjen18,L2,HSPC,ProB4,unknown,"Seperated from other cells in both global and HSPC UMAP
+Express both APOC1 (MEP gene) and CYGB (ProB gene)"
+Oetjen18,L2,LyB-Other,ALLOK,ALLOK,
+Oetjen18,L2,Mye,CD14Mono4,CD16Mono,More likely to be CD14+CD16+ intermediate monocyte but we don’t have this in l2
+Oetjen18,L2,Mye,pre-pDC1,pDC,"Express many pDC genes e.g. SCAMP5,PTCRA"
+Oetjen18,L2,Mye,pre-pDC2,pDC,"Express many pDC genes e.g. SCAMP5,PTCRA"
+Oetjen18,L2,LyT-NK,ProlifNK5,NKCD56,Express NCAM1 and KLRC1
+Oetjen18,L2,LyT-NK,ProlifNK8,NKCD56,"Express NCAM1 and KLRC1, but at a weaker level. Low KLRC2 expression"
+Oetjen18,L2,LyT-NK,ProlifNK12,NKCD56,Express NCAM1 and KLRC1
+Oetjen18,L2,LyT-NK,ProlifNK6,NK,Express KLRC2
+Oetjen18,L2,LyT-NK,ProlifNK11,NK,Express KLRC2
+Oetjen18,L2,LyT-NK,ProlifNK13,NK,Express KLRC2
+Oetjen18,L2,LyT-NK,ProlifNK1,CD8Eff2,Express GZMB and GZMH
+Oetjen18,L2,LyT-NK,ProlifNK2,CD8Eff2,Express GZMB and GZMH
+Oetjen18,L2,LyT-NK,ProlifNK3,CD8Eff2,Express GZMB and GZMH
+Oetjen18,L2,LyT-NK,ProlifNK7,CD8Eff2,Express GZMB and GZMH
+Oetjen18,L2,LyT-NK,ProlifNK9,CD8Eff2,Express GZMB and GZMH
+Oetjen18,L2,LyT-NK,ProlifNK10,CD8Eff3,"Express GZMK, not expressing IFNG"
+Oetjen18,L2,LyT-NK,CD8Naive5,CD8Mem,Lower in CD8B
+Oetjen18,L2,LyT-NK,CD4Naive2,CD4Naive,"not CD4 and not CD8, but UMAP closer to CD4Naive"
+Oetjen18,L2,LyT-NK,CD4Naive3,CD4Naive,"not CD4 and not CD8, but UMAP closer to CD4Naive"
+Oetjen18,L2,MegaEry,ALLOK,ALLOK,"Note: LateEry can be further split, do this after integration"
+Luecken21a,L2,HSPC,ProB9,CLP,"Express weak SPINK2, group with CLP"
+Luecken21a,L2,HSPC,CLP2,LMPP,"High C1QTNF4, NPW"
+Luecken21a,L2,HSPC,CLP3,LMPP,"High C1QTNF4, NPW"
+Luecken21a,L2,HSPC,CLP4,LMPP,"High C1QTNF4, NPW"
+Luecken21a,L2,HSPC,LMPP7,HSC,"High CRHBP, AVP"
+Luecken21a,L2,HSPC,LMPP4,HSC,"High CRHBP, AVP"
+Luecken21a,L2,LyB-Other,ALLOK,ALLOK,
+Luecken21a,L2,LyT-NK,ProlifNK16,CD8Eff2,"Express GZMB, close to CD8Eff2 on UMAP"
+Luecken21a,L2,LyT-NK,CD4Mem3,CD8Eff3,Express GZMK
+Luecken21a,L2,LyT-NK,CD4Mem8,CD8Eff3,Express GZMK
+Luecken21a,L2,LyT-NK,CD8Eff32,CD8Eff1,Strong IFNG
+Luecken21a,L2,LyT-NK,CD4Naive8,CD4Eff,Express CD4 and CCR6
+Luecken21a,L2,LyT-NK,MAIT1,CD4Eff,Express CD4 and CCR6
+Luecken21a,L2,LyT-NK,MAIT3,CD4Eff,Express CD4 and CCR6
+Luecken21a,L2,LyT-NK,MAIT5,CD4Eff,Express CD4 and CCR6
+Luecken21a,L2,LyT-NK,CD4Mem5,CD4Eff,Express CD4 and CCR6
+Luecken21a,L2,LyT-NK,CD4Mem7,CD4Eff,Express CD4 and CCR6
+Luecken21a,L2,LyT-NK,CD4Mem2,CD4Eff,Express CD4 and CXCR3
+Luecken21a,L2,LyT-NK,CD4Naive3,CD4Eff,Express CD4 and CCR6
+Luecken21a,L2,LyT-NK,ProlifNK1,NK,"Express FCGR3A but KLRC2 low, KLRB1 high"
+Luecken21a,L2,LyT-NK,ProlifNK3,NK,"Express FCGR3A but KLRC2 low, KLRB1 high"
+Luecken21a,L2,LyT-NK,ProlifNK10,NK,"Express FCGR3A but KLRC2 low, KLRB1 high"
+Luecken21a,L2,LyT-NK,ProlifNK8,NK,"Express FCGR3A but KLRC2 low, KLRB1 high"
+Luecken21a,L2,LyT-NK,ProlifNK2,NK,"Express FCGR3A but KLRC2 low, KLRB1 high"
+Luecken21a,L2,LyT-NK,ProlifNK12,NK,"Express FCGR3A but KLRC2 low, KLRB1 high"
+Luecken21a,L2,LyT-NK,ProlifNK14,NK,"Express FCGR3A but KLRC2 low, KLRB1 high"
+Luecken21a,L2,LyT-NK,ProlifNK15,NKCD56," KLRC1+, NCAM1+,KLRC2+"
+Luecken21a,L2,LyT-NK,ProlifNK11,NKCD56," KLRC1+, NCAM1+,KLRC2+"
+Luecken21a,L2,LyT-NK,ProlifNK17,NK,"Express FCGR3A but KLRC2 low, KLRB1 high"
+Luecken21a,L2,LyT-NK,ProlifNK7,CD8Eff2,"Express GZMB, GZMH "
+Luecken21a,L2,LyT-NK,ProlifNK13,CD8Eff2,"Express GZMB, GZMH "
+Luecken21a,L2,LyT-NK,ProlifNK4,CD8Eff2,"Express GZMB, GZMH "
+Luecken21a,L2,LyT-NK,ProlifNK5,CD8Eff2,"Express GZMB, GZMH "
+Luecken21a,L2,LyT-NK,ProlifNK6,CD8Eff2,"Express GZMB, GZMH "
+Luecken21a,L2,MegaEry,LateEry10,EarlyEry,"Express GATA1, GATA2"
+Luecken21a,L2,MegaEry,LateEry24,EarlyEry,Express CNRIP1
+Luecken21a,L2,Mye,pre-mDC8,ASDC,Express high AXL
+Luecken21a,L2,Mye,pre-mDC10,cDC2,Express CLEC10A and CD1C
+Luecken21a,L2,Mye,pre-mDC2,cDC2,Express CLEC10A and CD1C
+Luecken21a,L2,Mye,pre-mDC3,cDC2,Express CLEC10A and CD1C
+Luecken21a,L2,Mye,pre-pDC1,pDC,"Express many pDC genes e.g. SCAMP5,PTCRA"
+Luecken21a,L2,Mye,pre-pDC2,pDC,"Express many pDC genes e.g. SCAMP5,PTCRA"
+Luecken21a,L2,Mye,pre-pDC3,pDC,"Express many pDC genes e.g. SCAMP5,PTCRA"
+Luecken21a,L2,Mye,pre-pDC4,pDC,"Express many pDC genes e.g. SCAMP5,PTCRA"
+Luecken21a,L2,Mye,CD14Mono24,CD16Mono,Express FCGR3A
+Luecken21a,L2,Mye,pre-mDC9,CD16Mono,Express FCGR3A
+Luecken21a,L2,Mye,CD14Mono23,CD16Mono,Express FCGR3A
+Luecken21a,L2,Mye,CD14Mono9,pre-mDC,Express RNASE2 more
+Luecken21a,L2,Mye,CD14Mono8,pre-mDC,Express RNASE2 more
+Luecken21b,L2,HSPC,HSC3,MEP,Express EPOR 
+Luecken21b,L2,HSPC,HSC12,MKP,Express ITGA2B
+Luecken21b,L2,HSPC,HSC9,MKP,Express ITGA2B
+Luecken21b,L2,HSPC,HSC7,GMP,Express MPO
+Luecken21b,L2,HSPC,HSC8,GMP,Express MPO
+Luecken21b,L2,HSPC,HSC2,LMPP,"Express SPINK2, MPO"
+Luecken21b,L2,HSPC,ProB2,unknown,"ITGAM+, weak CHRBP. "
+Luecken21b,L2,LyB-Other,TransB1,ProB,CD34+
+Luecken21b,L2,LyB-Other,TransB4,HSC,CRHBP+
+Luecken21b,L2,LyB-Other,NaiveB14,TransB,"TCL1A+,FCER2-"
+Luecken21b,L2,LyB-Other,NaiveB6,TransB,"TCL1A+,FCER2-"
+Luecken21b,L2,LyB-Other,NaiveB5,MemB,"ARHGAP24+, FCER2-"
+Luecken21b,L2,LyB-Other,NaiveB9,MemB,"ARHGAP24+, FCER2-"
+Luecken21b,L2,LyT-NK,CD4Naive7,unknown,"not expressing T-NK markers, express NaiveB markers CD19, FCER2"
+Luecken21b,L2,LyT-NK,MAIT5,CD8Eff3,Express GZMK but not IFNG
+Luecken21b,L2,LyT-NK,MAIT7,CD8Eff3,Express GZMK but not IFNG
+Luecken21b,L2,LyT-NK,CD4Mem1,CD8Eff3,Express GZMK but not IFNG
+Luecken21b,L2,LyT-NK,CD4Mem9,CD8Eff3,Express GZMK but not IFNG
+Luecken21b,L2,LyT-NK,ProlifNK15,CD8Eff3,Express GZMK but not IFNG
+Luecken21b,L2,LyT-NK,CD4Mem6,CD8Eff3,Express GZMK but not IFNG
+Luecken21b,L2,LyT-NK,CD4Naive1,CD8Naive,CD8B and CCR7..
+Luecken21b,L2,LyT-NK,CD4Naive11,CD4Eff,"Express CD4 and CCR6, but also IL7R"
+Luecken21b,L2,LyT-NK,CD4Naive4,CD4Eff,"Express CD4 and CCR6, but also IL7R"
+Luecken21b,L2,LyT-NK,CD4Naive10,CD4Eff,"Express CD4 and CCR6, but also IL7R"
+Luecken21b,L2,LyT-NK,CD4Mem2,CD4Eff,"Express CD4 and CCR6, but also IL7R"
+Luecken21b,L2,LyT-NK,CD4Mem3,CD4Eff,"Express CD4 and CCR6, but also IL7R"
+Luecken21b,L2,LyT-NK,CD4Mem5,CD4Eff,"Express CD4 and CCR6, but also IL7R"
+Luecken21b,L2,LyT-NK,CD4Mem8,CD4Eff,"Express CD4 and CCR6, but also IL7R"
+Luecken21b,L2,LyT-NK,MAIT1,CD4Eff,"Express CD4 and CCR6, but also IL7R"
+Luecken21b,L2,LyT-NK,CD4Mem4,CD4Eff,"Express CD4 and CCR6, but also IL7R"
+Luecken21b,L2,LyT-NK,CD4Mem7,CD4Eff,"Express CD4 and CCR6, but also IL7R"
+Luecken21b,L2,LyT-NK,ProlifNK7,CD8Eff2,Express GZMB and GZMH
+Luecken21b,L2,LyT-NK,ProlifNK13,CD8Eff2,Express GZMB and GZMH
+Luecken21b,L2,LyT-NK,ProlifNK17,CD8Eff2,Express GZMB and GZMH
+Luecken21b,L2,LyT-NK,ProlifNK4,CD8Eff2,Express GZMB and GZMH
+Luecken21b,L2,LyT-NK,ProlifNK5,CD8Eff2,Express GZMB and GZMH
+Luecken21b,L2,LyT-NK,ProlifNK11,NK,KLRC2 and FCGR3A
+Luecken21b,L2,LyT-NK,ProlifNK1,NK,KLRC2 and FCGR3A
+Luecken21b,L2,LyT-NK,ProlifNK3,NK,KLRC2 and FCGR3A
+Luecken21b,L2,LyT-NK,ProlifNK16,NKCD56,"NCAM1+, FCGR3A+, KLRC2+"
+Luecken21b,L2,LyT-NK,ProlifNK6,NKCD56,"NCAM1+, FCGR3A+, KLRC2+"
+Luecken21b,L2,LyT-NK,ProlifNK9,NKCD56,"NCAM1+, FCGR3A+, KLRC2+"
+Luecken21b,L2,LyT-NK,ProlifNK10,NKCD56,"NCAM1+, FCGR3A+, KLRC2+"
+Luecken21b,L2,LyT-NK,ProlifNK14,NKCD56,"NCAM1+, FCGR3A+, KLRC2+"
+Luecken21b,L2,LyT-NK,ProlifNK12,NK,KLRC2 altho weak
+Luecken21b,L2,LyT-NK,ProlifNK2,NK,KLRC2 altho weak
+Luecken21b,L2,LyT-NK,MAIT3,NK,KLRC2 altho weak
+Luecken21b,L2,LyT-NK,ProlifNK18,NKCD56,NCAM1+ and KLRC1+
+Luecken21b,L2,MegaEry,LateEry31,EarlyEry,Express CNRIP1 
+Luecken21b,L2,MegaEry,LateEry21,EarlyEry,Express CNRIP1
+Luecken21b,L2,MegaEry,LateEry15,EarlyEry,Express CNRIP1
+Luecken21b,L2,MegaEry,LateEry32,EarlyEry,Express CNRIP1
+Luecken21b,L2,MegaEry,LateEry23,EarlyEry,Express CNRIP1
+Luecken21b,L2,MegaEry,LateEry33,EarlyEry,Express CNRIP1
+Luecken21b,L2,MegaEry,LateEry13,EarlyEry,Express CNRIP1
+Luecken21b,L2,MegaEry,LateEry5,EarlyEry,Express CNRIP1
+Luecken21b,L2,MegaEry,LateEry22,EarlyEry,Express CNRIP1
+Luecken21b,L2,MegaEry,LateEry7,EarlyEry,Express CNRIP1
+Luecken21b,L2,Mye,pre-mDC4,CD14Mono,"Express ITGAM, cluster with CD14Mono"
+Luecken21b,L2,Mye,pre-mDC7,CD14Mono,"Express ITGAM, cluster with CD14Mono"
+Luecken21b,L2,Mye,CD14Mono8,GMP,"CD34+, MPO+"
+Luecken21b,L2,Mye,pre-mDC3,GMP,MPO+
+Luecken21b,L2,Mye,CD14Mono7,GMP,MPO+
+Luecken21b,L2,Mye,pre-mDC2,GMP,"MPO+, but weaker"
+Luecken21b,L2,Mye,CD14Mono5,CD16Mono,FCGR3A
+Luecken21b,L2,Mye,CD14Mono3,CD16Mono,FCGR3A
+Luecken21b,L2,Mye,CD14Mono10,CD16Mono,FCGR3A
+Luecken21b,L2,Mye,pre-pDC1,pDC,"Express many pDC genes e.g. SCAMP5,PTCRA"
+Luecken21b,L2,Mye,pre-pDC2,pDC,"Express many pDC genes e.g. SCAMP5,PTCRA"
+Luecken21b,L2,Mye,pre-pDC3,pDC,"Express many pDC genes e.g. SCAMP5,PTCRA"
+Luecken21b,L2,Mye,pre-pDC4,pDC,"Express many pDC genes e.g. SCAMP5,PTCRA"
+Luecken21b,L2,Mye,pre-pDC5,pDC,"Express many pDC genes e.g. SCAMP5,PTCRA"
